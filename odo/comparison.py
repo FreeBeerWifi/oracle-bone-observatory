@@ -32,8 +32,11 @@ def save(folder, out):
         )
     for name, v in answers.items():
         if name.endswith("short"):
-            paired = answers[name[0] + "-100-0-short"][: len(v)]
-            report[name]["same_prefix_100"] = metric(gold[: len(v)], paired)
+            start = int(name.split("-")[2])
+            paired = answers[name[0] + "-100-0-short"][start : start + len(v)]
+            report[name]["same_prefix_100"] = metric(
+                gold[start : start + len(v)], paired
+            )
     report["key_hash"] = digest((folder / "key.json").read_bytes())
     (out / "summary.json").write_text(json.dumps(report, ensure_ascii=False, indent=2))
     (out / "check.json").write_text(

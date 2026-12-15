@@ -1,0 +1,105 @@
+{
+  "gallery": 64136,
+  "metrics": {
+    "raw": {
+      "n": 500,
+      "correct": 240,
+      "wrong": 260,
+      "abstain": 0,
+      "recall5": 298
+    },
+    "raw2": {
+      "n": 500,
+      "correct": 141,
+      "wrong": 36,
+      "abstain": 323
+    },
+    "raw3": {
+      "n": 500,
+      "correct": 91,
+      "wrong": 12,
+      "abstain": 397
+    },
+    "raw5": {
+      "n": 500,
+      "correct": 41,
+      "wrong": 2,
+      "abstain": 457
+    },
+    "blur": {
+      "n": 500,
+      "correct": 261,
+      "wrong": 239,
+      "abstain": 0,
+      "recall5": 314
+    },
+    "blur2": {
+      "n": 500,
+      "correct": 171,
+      "wrong": 46,
+      "abstain": 283
+    },
+    "blur3": {
+      "n": 500,
+      "correct": 127,
+      "wrong": 15,
+      "abstain": 358
+    },
+    "blur5": {
+      "n": 500,
+      "correct": 76,
+      "wrong": 3,
+      "abstain": 421
+    },
+    "shift": {
+      "n": 500,
+      "correct": 296,
+      "wrong": 204,
+      "abstain": 0,
+      "recall5": 351
+    },
+    "shift2": {
+      "n": 500,
+      "correct": 200,
+      "wrong": 44,
+      "abstain": 256
+    },
+    "shift3": {
+      "n": 500,
+      "correct": 157,
+      "wrong": 12,
+      "abstain": 331
+    },
+    "shift5": {
+      "n": 500,
+      "correct": 107,
+      "wrong": 1,
+      "abstain": 392
+    },
+    "mix": {
+      "n": 500,
+      "correct": 261,
+      "wrong": 239,
+      "abstain": 0,
+      "recall5": 315
+    },
+    "mix2": {
+      "n": 500,
+      "correct": 166,
+      "wrong": 38,
+      "abstain": 296
+    },
+    "mix3": {
+      "n": 500,
+      "correct": 113,
+      "wrong": 12,
+      "abstain": 375
+    },
+    "mix5": {
+      "n": 500,
+      "correct": 69,
+      "wrong": 2,
+      "abstain": 429
+    }
+  }
+}

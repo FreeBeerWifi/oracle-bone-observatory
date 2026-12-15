@@ -6,6 +6,10 @@
 
 ## 当前可复现的内容
 
+[百字双轨压缩实验与 500 字检索验证](results/compression/README.md) · [配对首选与用量](results/compression/paired.json) · [逐图参考](results/compression/check.json)
+
+百图精简拼图中，直接盲推命中 7 字，提供平移检索结果后命中 56 字，直接取平移检索首位命中 62 字。去掉参考库中全部目标标签后，原始检索辅助仅命中 8 字。此组测试评估已释字识别和用量，单独列出，不纳入匿名单图榜。
+
 **首轮 Codex Medium 实测** · [直接盲推](results/pilot/direct.jsonl) · [近邻辅助](results/pilot/evidence.jsonl) · [配对计分](results/medium.json) · [哈希](results/pilot/manifest.json)
 
 4 张全新匿名 HUST-OBC 图，固定种子 20261215，排除前两批 110 图。8 个独立临时会话。已释样本仅 2 张。A 轨均未给出整字候选。B 轨在「寧」上给出正确首选，另外一张「濘」未识别。两张未释样本均无整字候选。「寧」的五个近邻标签全部为「寧」，这是有同类参考的识别，不能归为独立破译。样本不足以比较模型强度或证据收益。
@@ -44,5 +48,3 @@ python3 -m odo.export ../private/run01 codex ../private/approved.sha256 results/
 已完成项按请求摘要跳过。异常会保留 .pending，需要审核并封存失败记录后才能另开重试，禁止按预测质量择优。导出前逐项审阅来源权限与预测内容，approved.sha256 每行填一份获准预测文件的完整 SHA-256。两个轨道分别导出 JSONL，校验文件为 manifest.json。统计只纳入可验证 K 类，未识别保留在分母。宏平均按参考字分组。
 
 当前是研究先导工具。严格隔离的隐藏评测、全量付费运行、完整六路材料采集、专家结论与申奖均未完成。代码使用 [Apache-2.0](LICENSE)，第三方数据按各自条款获取。
-
-[100 字压缩实验及双轨原始输出](results/compression/README.md)
