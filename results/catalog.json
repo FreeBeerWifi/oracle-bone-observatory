@@ -1,0 +1,35 @@
+{
+  "sources": {
+    "evobc": {
+      "views": 151362,
+      "gray_pixels": 75017,
+      "source_positions": 151362,
+      "native_groups": 1762
+    },
+    "hust": {
+      "views": 145072,
+      "gray_pixels": 142778,
+      "source_positions": 145072,
+      "native_groups": 12579
+    },
+    "obimd": {
+      "views": 187304,
+      "gray_pixels": 187244,
+      "source_positions": 93652,
+      "native_groups": 1731
+    }
+  },
+  "unique_gray_pixels": 405029,
+  "gaps": [
+    [
+      "obimd",
+      "bbox outside",
+      4
+    ],
+    [
+      "obimd",
+      "placeholder or no bbox",
+      43334
+    ]
+  ]
+}

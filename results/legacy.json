@@ -1,0 +1,24 @@
+{
+  "historical": {
+    "n": 56,
+    "answered": 13,
+    "preferred": 5,
+    "top1": 7,
+    "top3": 7,
+    "top5": 7,
+    "micro": 0.125,
+    "macro": 0.12727272727272726,
+    "accuracy_if_answered": 0.5384615384615384
+  },
+  "deciphered": {
+    "n": 55,
+    "answered": 12,
+    "preferred": 5,
+    "top1": 7,
+    "top3": 7,
+    "top5": 7,
+    "micro": 0.12727272727272726,
+    "macro": 0.12962962962962962,
+    "accuracy_if_answered": 0.5833333333333334
+  }
+}

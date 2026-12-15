@@ -1,0 +1,33 @@
+{
+  "direct": {
+    "n": 2,
+    "answered": 0,
+    "preferred": 0,
+    "top1": 0,
+    "top3": 0,
+    "top5": 0,
+    "micro": 0.0,
+    "macro": 0.0,
+    "accuracy_if_answered": null,
+    "prediction_digest": "ae8f1fb7d9531163c52a6ddc3af6575da1fca6696e6680babd893176d02f129c"
+  },
+  "evidence": {
+    "n": 2,
+    "answered": 1,
+    "preferred": 1,
+    "top1": 1,
+    "top3": 1,
+    "top5": 1,
+    "micro": 0.5,
+    "macro": 0.5,
+    "accuracy_if_answered": 1.0,
+    "prediction_digest": "7e430193a7f0838f6c0c6d4bd125e12018256d3c03431454caffad84f51a8595"
+  },
+  "total": 4,
+  "only_direct": 0,
+  "only_evidence": 1,
+  "both": 0,
+  "neither": 1,
+  "backend": "codex",
+  "mode": "pilot"
+}
