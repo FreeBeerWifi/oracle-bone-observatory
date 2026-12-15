@@ -1,0 +1,38 @@
+{
+  "0.98/1": {
+    "n": 93,
+    "correct": 53,
+    "wrong": 40,
+    "abstain": 0
+  },
+  "0.98/3": {
+    "n": 93,
+    "correct": 41,
+    "wrong": 52,
+    "abstain": 0
+  },
+  "0.9/1": {
+    "n": 93,
+    "correct": 47,
+    "wrong": 46,
+    "abstain": 0
+  },
+  "0.9/3": {
+    "n": 93,
+    "correct": 31,
+    "wrong": 62,
+    "abstain": 0
+  },
+  "0.85/1": {
+    "n": 93,
+    "correct": 46,
+    "wrong": 47,
+    "abstain": 0
+  },
+  "0.85/3": {
+    "n": 93,
+    "correct": 30,
+    "wrong": 63,
+    "abstain": 0
+  }
+}
