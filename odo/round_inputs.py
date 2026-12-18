@@ -33,10 +33,12 @@ def jobs(folder):
             }
 
 
-def unpack(job, response):
+def unpack(job, response, *, width=False):
     for key in ["job", "image_sha", "prompt_sha", "model", "effort"]:
         check(job[key] == response[key], key)
     pred = json.loads(response["raw"])
+    if width and isinstance(pred, list):
+        pred = ["?" if x == "？" else x for x in pred]
     check(
         isinstance(pred, list)
         and len(pred) == 100
@@ -56,11 +58,13 @@ def unpack(job, response):
     return pred
 
 
-def score(folder, responses):
+def score(folder, responses, *, width=False):
     answers = {"A": [], "B": []}
     for job in jobs(folder):
         name = job["job"]
-        answers[name[0]].extend(unpack(job, read(responses / (name + ".json"))))
+        answers[name[0]].extend(
+            unpack(job, read(responses / (name + ".json")), width=width)
+        )
     for f in ["vault/key.json", "vault/cards.json"]:
         check(digest((folder / f).read_bytes()) == read(folder / "manifest.json")[f], f)
     key = read(folder / "vault/key.json")
